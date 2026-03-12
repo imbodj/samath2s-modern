@@ -4,7 +4,6 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/theme/app_theme.dart';
-import '../chapters/chapters_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -79,11 +78,12 @@ class HomeScreen extends StatelessWidget {
                       ],
                     ),
                     child: ClipOval(
-                      child: Image.asset('assets/logoquiz.png', fit: BoxFit.cover),
+                      child:
+                          Image.asset('assets/logoquiz.png', fit: BoxFit.cover),
                     ),
                   ),
                   const SizedBox(height: 28),
-                  Text(
+                  const Text(
                     'Mathématiques',
                     style: TextStyle(
                       fontSize: 32,
@@ -94,11 +94,13 @@ class HomeScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 8),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 6),
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 20, vertical: 6),
                     decoration: BoxDecoration(
                       color: AppTheme.primaryBlue.withOpacity(0.1),
                       borderRadius: BorderRadius.circular(20),
-                      border: Border.all(color: AppTheme.primaryBlue.withOpacity(0.3)),
+                      border: Border.all(
+                          color: AppTheme.primaryBlue.withOpacity(0.3)),
                     ),
                     child: Text(
                       'Seconde S  ·  Sénégal',
@@ -113,12 +115,14 @@ class HomeScreen extends StatelessWidget {
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton.icon(
-                      onPressed: () => Navigator.pushNamed(context, AppRoutes.chapters),
+                      onPressed: () =>
+                          Navigator.pushNamed(context, AppRoutes.chapters),
                       icon: const Icon(Icons.menu_book, size: 22),
                       label: const Text(AppStrings.chooseTheme),
                       style: ElevatedButton.styleFrom(
                         padding: const EdgeInsets.symmetric(vertical: 16),
-                        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                        textStyle: const TextStyle(
+                            fontSize: 20, fontWeight: FontWeight.bold),
                       ),
                     ),
                   ),
@@ -224,7 +228,8 @@ class _DrawerItem extends StatelessWidget {
   final String label;
   final VoidCallback onTap;
 
-  const _DrawerItem({required this.icon, required this.label, required this.onTap});
+  const _DrawerItem(
+      {required this.icon, required this.label, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -253,12 +258,10 @@ class _AppBarWave extends ContinuousRectangleBorder {
     const r = 120.0;
     final path = Path();
     path.lineTo(0, rect.height);
-    path.quadraticBezierTo(
-        rect.width / 2 - r / 2 - 20, rect.height + 12, rect.width / 2 - 60, rect.height + 40);
-    path.cubicTo(
-        rect.width / 2 - 30, rect.height + r - 35,
-        rect.width / 2 + 30, rect.height + r - 35,
-        rect.width / 2 + 60, rect.height + 40);
+    path.quadraticBezierTo(rect.width / 2 - r / 2 - 20, rect.height + 12,
+        rect.width / 2 - 60, rect.height + 40);
+    path.cubicTo(rect.width / 2 - 30, rect.height + r - 35, rect.width / 2 + 30,
+        rect.height + r - 35, rect.width / 2 + 60, rect.height + 40);
     path.quadraticBezierTo(
         rect.width / 2 + r / 2 + 20, rect.height, rect.width, rect.height);
     path.lineTo(rect.width, 0);
