@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "758455886727",
+    "project_id": "ndap-e81a2",
+    "storage_bucket": "ndap-e81a2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758455886727:android:b2d40f261144b83268e922",
+        "android_client_info": {
+          "package_name": "com.ismaila.samaths_2s"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "758455886727-cpq2v5d0fe21krr0hhsuhu61gvl42g5g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTjxVU0UGlzqC3ZEU4wGacptfknFsQUkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "758455886727-cpq2v5d0fe21krr0hhsuhu61gvl42g5g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
